@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Craft Cocktail Bar &amp; Live Music Lounge | Fullerton, CA — Mi Vida Loca</title>
+<meta name="description" content="Mi Vida Loca: craft cocktail bar and live music lounge in Fullerton, CA. 912 Williamson Ave. $12 signature cocktails, live music Thursday–Sunday, 8:30 PM–2 AM.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["BarOrPub", "NightClub"],
+      "name": "Mi Vida Loca Bar & Lounge",
+      "image": "https://mividalocabar.com/assets/logo.png",
+      "url": "https://mividalocabar.com/",
+      "telephone": "",
+      "priceRange": "$$",
+      "servesCuisine": "Cocktail Bar",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "912 Williamson Ave",
+        "addressLocality": "Fullerton",
+        "addressRegion": "CA",
+        "postalCode": "92832",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "20:30",
+          "closes": "02:00"
+        }
+      ],
+      "sameAs": ["https://instagram.com/mividalocabar"],
+      "amenityFeature": { "@type": "LocationFeatureSpecification", "name": "Live Music", "value": true },
+      "hasMenu": {
+        "@type": "Menu",
+        "name": "Specialty Cocktails",
+        "hasMenuSection": {
+          "@type": "MenuSection",
+          "name": "Signature Cocktails ($12 each)",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "La Vampira", "description": "Cazadores Blanco Tequila, Triple Sec, Blood Orange, Pineapple, Lime & Tajín Rim", "offers": { "@type": "Offer", "price": "12", "priceCurrency": "USD" } },
+            { "@type": "MenuItem", "name": "Escandalo", "description": "El Silencio Mezcal, Ancho Reyes Chile, Grapefruit, Lime, Agave, Chamoy & Squirt", "offers": { "@type": "Offer", "price": "12", "priceCurrency": "USD" } },
+            { "@type": "MenuItem", "name": "Santeria", "description": "Empress 1908 Gin, Luxardo, Raspberry & Lemon", "offers": { "@type": "Offer", "price": "12", "priceCurrency": "USD" } },
+            { "@type": "MenuItem", "name": "Como La Flor", "description": "Appleton Estate Rum, Lillet Blanc, Orgeat, Pineapple, Lemon & Meyers Dark Rum Float", "offers": { "@type": "Offer", "price": "12", "priceCurrency": "USD" } },
+            { "@type": "MenuItem", "name": "El Cucuy", "description": "Wild Turkey 101, St. Germain Elderflower, Lime, Honey, Angostura & Ginger Beer", "offers": { "@type": "Offer", "price": "12", "priceCurrency": "USD" } }
+          ]
+        }
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="_ds/nocturne-7c86a295-c35d-4276-b2b3-59adea131204/styles.css">
+<script src="_ds/nocturne-7c86a295-c35d-4276-b2b3-59adea131204/_ds_bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<style>
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #161826; color: #e9e9ed; font-family: "Inter", system-ui, sans-serif; font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  *, *::before, *::after { box-sizing: border-box; }
+  a { color: #b5abfc; text-decoration: none; text-underline-offset: 3px; }
+  a:hover { color: #d2cefd; text-decoration: underline; }
+  img { display: block; max-width: 100%; }
+  ::selection { background: #423a6a; color: #f5f4ff; }
+  :focus { outline: none; }
+  :focus-visible { outline: 2px solid #9184d9; outline-offset: 2px; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #161826; }
+  ::-webkit-scrollbar-thumb { background: #3f424d; border-radius: 8px; }
+  ::-webkit-scrollbar-thumb:hover { background: #5d5294; }
+  @keyframes mvl-marquee { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
+  @keyframes mvl-drift { 0% { transform: scale(1.08) translate3d(0,0,0); } 50% { transform: scale(1.14) translate3d(-1.5%,-1%,0); } 100% { transform: scale(1.08) translate3d(0,0,0); } }
+  @keyframes mvl-float { 0%,100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-14px,0); } }
+  @keyframes mvl-pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+  @keyframes mvl-cue { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(16px); opacity: 0; } }
+  @keyframes mvl-grain { 0%,100% { transform: translate3d(0,0,0); } 10% { transform: translate3d(-4%,-4%,0); } 30% { transform: translate3d(3%,-2%,0); } 50% { transform: translate3d(-2%,3%,0); } 70% { transform: translate3d(4%,2%,0); } 90% { transform: translate3d(-3%,1%,0); } }
+  @keyframes mvl-sheen { 0% { background-position: -140% 0; } 100% { background-position: 240% 0; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } html { scroll-behavior: auto; } }
+</style>
+<template id="__bundler_thumbnail">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#161826"/><circle cx="200" cy="200" r="118" fill="none" stroke="#9184d9" stroke-width="2"/><text x="200" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="62" letter-spacing="4" fill="#f3f5fe">MVL</text><text x="200" y="228" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="7" fill="#9184d9">BAR &amp; LOUNGE</text></svg>
+</template>
+</helmet>
+
+<div data-mvl-root style="position: relative; width: 100%; background: #161826;">
+
+  <div data-grain aria-hidden="true" style="position: fixed; inset: -150%; z-index: 95; pointer-events: none; opacity: .045; animation: mvl-grain 1.1s steps(4) infinite; background-image: radial-gradient(rgba(233,233,237,.9) 0.5px, transparent 0.6px); background-size: 3px 3px;"></div>
+  <div aria-hidden="true" style="position: fixed; inset: 0; z-index: 94; pointer-events: none; box-shadow: inset 0 0 260px 40px rgba(15,16,24,0.55);"></div>
+
+  <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+    <div data-preloader style="position: fixed; inset: 0; z-index: 100; background: #161826; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;">
+      <img src="assets/logo.png" alt="Mi Vida Loca" style="width: 128px; height: 128px; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 1px #3f424d, 0 0 60px rgba(145,132,217,0.28); animation: mvl-float 4s ease-in-out infinite;">
+      <div style="width: 190px; height: 2px; background: #292b31; border-radius: 999px; overflow: hidden;">
+        <div data-preload-bar style="width: 0%; height: 100%; background: #9184d9; transition: width .3s ease;"></div>
+      </div>
+      <div style="font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: #75798c;">Pouring</div>
+    </div>
+  </sc-if>
+
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 80;">
+    <div data-nav style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px 28px; transition: background .4s ease, box-shadow .4s ease, padding .4s ease;">
+      <a href="#top" style="display: flex; align-items: center; gap: 11px; color: #e9e9ed; text-decoration: none;">
+        <img src="assets/logo.png" alt="" style="width: 34px; height: 34px; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 1px #3f424d;">
+        <span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .1em; text-transform: uppercase; line-height: 1;">Mi Vida Loca</span>
+      </a>
+      <nav data-nav-links style="display: flex; align-items: center; gap: 26px;">
+        <a href="#cocktails" style="font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #b2b6ca; text-decoration: none; transition: color .2s ease;" style-hover="color: #e9e9ed;">Cocktails</a>
+        <a href="#beer" style="font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #b2b6ca; text-decoration: none; transition: color .2s ease;" style-hover="color: #e9e9ed;">Beer</a>
+        <a href="#events" style="font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #b2b6ca; text-decoration: none; transition: color .2s ease;" style-hover="color: #e9e9ed;">Events</a>
+        <a href="#gallery" style="font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #b2b6ca; text-decoration: none; transition: color .2s ease;" style-hover="color: #e9e9ed;">Gallery</a>
+        <a href="#book" style="font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #b2b6ca; text-decoration: none; transition: color .2s ease;" style-hover="color: #e9e9ed;">Book</a>
+        <a href="https://maps.google.com/?q=912+Williamson+Ave,+Fullerton,+CA+92832" target="_blank" rel="noopener" style="padding: 9px 18px; border-radius: 999px; border: 1px solid #9184d9; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #d2cefd; text-decoration: none; transition: background .25s ease, color .25s ease;" style-hover="background: rgba(145,132,217,0.16); color: #f5f4ff;">Find Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+    <section data-hero="marquee" data-screen-label="Hero B — Marquee" style="position: relative; display: block; height: 100vh; min-height: 640px; overflow: hidden; background: #0f1018;">
+    <video data-loop-video src="assets/hero.mp4" muted loop autoPlay playsInline preload="auto" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .82; filter: brightness(1.1) contrast(1.05); animation: mvl-drift 26s ease-in-out infinite;"></video>
+    <div style="position: absolute; inset: 0; background: radial-gradient(90% 70% at 50% 40%, rgba(38,42,96,0.12) 0%, rgba(22,24,38,0.32) 60%, rgba(22,24,38,0.35) 100%);"></div>
+    <div style="position: absolute; inset: 0; opacity: .2; pointer-events: none; background-image: repeating-linear-gradient(0deg, rgba(233,233,237,0.06) 0px, rgba(233,233,237,0.06) 1px, transparent 1px, transparent 3px);"></div>
+
+    <div data-mq-content style="position: relative; height: 100%; display: grid; grid-template-columns: 1fr; align-content: center; justify-items: center; padding: 96px 24px 140px; text-align: center; will-change: opacity, transform;">
+      <img data-mq-logo src="assets/logo.png" alt="Mi Vida Loca crest" style="width: clamp(120px, 15vw, 200px); height: clamp(120px, 15vw, 200px); object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 1px #3f424d, 0 0 90px rgba(145,132,217,0.32); animation: mvl-float 7s ease-in-out infinite;">
+      <h1 data-mq-title style="margin: 26px 0 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 900; font-size: clamp(56px, 11.5vw, 208px); line-height: .8; letter-spacing: .005em; text-transform: uppercase; color: #f3f5fe; text-shadow: 0 4px 20px rgba(0,0,0,0.85);">Mi Vida Loca</h1>
+      <div style="margin: 18px 0 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 600; font-size: clamp(15px, 1.8vw, 22px); letter-spacing: .04em; text-transform: uppercase; color: #d2cefd; text-shadow: 0 4px 20px rgba(0,0,0,0.85);">Craft Cocktail Bar &amp; Live Music Lounge · Fullerton, CA</div>
+      <p data-mq-sub style="margin: 22px 0 0; max-width: 52ch; font-size: 16px; line-height: 1.7; color: #cfd3e5; text-wrap: pretty; text-shadow: 0 4px 20px rgba(0,0,0,0.85);">$12 specialty cocktails, live music Thursday through Sunday, and a happy hour that starts when most places are winding down.</p>
+      <div data-mq-cta style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+        <a href="#cocktails" style="padding: 15px 30px; border-radius: 999px; border: 1px solid #9184d9; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #d2cefd; text-decoration: none; transition: background .25s ease, transform .25s ease; text-shadow: 0 4px 20px rgba(0,0,0,0.85);" style-hover="background: rgba(145,132,217,0.18); transform: translateY(-2px);">See the cocktails</a>
+        <a href="#find" style="padding: 15px 30px; border-radius: 999px; border: 1px solid #3f424d; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #b2b6ca; text-decoration: none; transition: border-color .25s ease, transform .25s ease; text-shadow: 0 4px 20px rgba(0,0,0,0.85);" style-hover="border-color: #75798c; transform: translateY(-2px);">Hours &amp; directions</a>
+      </div>
+    </div>
+
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid #292b31; background: rgba(22,24,38,0.72); backdrop-filter: blur(10px); overflow: hidden; padding: 14px 0;">
+      <div style="display: flex; width: max-content; animation: mvl-marquee 26s linear infinite; gap: 0;">
+        <div style="display: flex; align-items: center; gap: 38px; padding-right: 38px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #75798c; white-space: nowrap;">
+          <span>La Vampira</span><span style="color: #5d5294;">✦</span><span>Escandalo</span><span style="color: #5d5294;">✦</span><span>Santeria</span><span style="color: #5d5294;">✦</span><span>Como La Flor</span><span style="color: #5d5294;">✦</span><span>El Cucuy</span><span style="color: #5d5294;">✦</span><span>Happy Hour 8–10:30</span><span style="color: #5d5294;">✦</span>
+        </div>
+        <div aria-hidden="true" style="display: flex; align-items: center; gap: 38px; padding-right: 38px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #75798c; white-space: nowrap;">
+          <span>La Vampira</span><span style="color: #5d5294;">✦</span><span>Escandalo</span><span style="color: #5d5294;">✦</span><span>Santeria</span><span style="color: #5d5294;">✦</span><span>Como La Flor</span><span style="color: #5d5294;">✦</span><span>El Cucuy</span><span style="color: #5d5294;">✦</span><span>Happy Hour 8–10:30</span><span style="color: #5d5294;">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="story" data-screen-label="Our Story" style="position: relative; padding: 172px 28px; max-width: 1240px; margin: 0 auto;">
+    <div data-cols style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 78px; align-items: start;">
+      <div>
+        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 22px;">01 — The place</div>
+        <h2 data-reveal style="margin: 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(40px, 5vw, 82px); line-height: .92; text-transform: uppercase; color: #f3f5fe;">We're not a<br>speakeasy</h2>
+        <div data-reveal style="margin-top: 28px; height: 1px; background: linear-gradient(to right, #5d5294, rgba(93,82,148,0) 70%);"></div>
+      </div>
+      <div style="padding-top: 8px;">
+        <p data-reveal style="margin: 0 0 20px; font-size: 19px; line-height: 1.62; color: #e9e9ed; text-wrap: pretty;">There's no password, no unmarked door, no host with a clipboard deciding whether you look right. There's a bar on Williamson Ave, a good sound system, and five cocktails we'd put against anything in Orange County.</p>
+        <p data-reveal style="margin: 0 0 20px; font-size: 16px; line-height: 1.7; color: #b2b6ca; text-wrap: pretty;">Mi Vida Loca opened for the people who want a real night out — the kind where the room is loud, the pours are honest and nobody's checking their phone. Thursday through Sunday, 8:30 to 2. Walk in.</p>
+        <div data-reveal style="margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+          <div><div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 46px; font-weight: 700; line-height: 1; color: #f3f5fe;">$12</div><div style="margin-top: 6px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Specialty cocktails</div></div>
+          <div><div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 46px; font-weight: 700; line-height: 1; color: #f3f5fe;">$3</div><div style="margin-top: 6px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Happy hour, daily</div></div>
+          <div><div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 46px; font-weight: 700; line-height: 1; color: #f3f5fe;">4</div><div style="margin-top: 6px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Nights a week</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cocktails" data-screen-label="Cocktails" style="position: relative; padding: 0 28px 172px; max-width: 1240px; margin: 0 auto;">
+    <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; margin-bottom: 56px;">
+      <div>
+        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 20px;">02 — The list</div>
+        <h2 data-reveal style="margin: 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 96px); line-height: .9; text-transform: uppercase; color: #f3f5fe;">Specialty<br>cocktails</h2>
+      </div>
+      <div data-reveal style="text-align: right;">
+        <div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 72px; font-weight: 700; line-height: 1; color: #9184d9;">$12</div>
+        <div style="font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: #75798c;">Every one of them</div>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px;">
+      <sc-for list="{{ cocktails }}" as="drink" hint-placeholder-count="5">
+        <article data-reveal data-card data-cocktail-card onClick="{{ openDrink }}" data-key="{{ drink.key }}" style="cursor: pointer; background: rgba(26,28,43,0.8); backdrop-filter: blur(10px); border: 1px solid #292b31; border-radius: 14px; padding: 40px 32px 34px; transition: border-color .4s ease, box-shadow .4s ease, background .4s ease;" style-hover="border-color: rgba(212,168,90,0.65); box-shadow: 0 0 0 1px rgba(212,168,90,0.45), 0 20px 44px rgba(0,0,0,0.5), 0 0 40px rgba(212,168,90,0.2); background: rgba(30,32,48,0.86); transform: translateY(-4px);">
+          <div style="font-family: 'Pinyon Script', cursive; font-size: 46px; line-height: 1.05; color: #f3f5fe;">{{ drink.name }}</div>
+          <div style="margin: 16px 0 16px; height: 1px; background: linear-gradient(to right, #5d5294, rgba(93,82,148,0) 85%);"></div>
+          <p style="margin: 0 0 18px; font-size: 12px; line-height: 1.8; letter-spacing: .08em; text-transform: uppercase; color: #b2b6ca;">{{ drink.desc }}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <sc-for list="{{ drink.tags }}" as="tag" hint-placeholder-count="2">
+              <span style="padding: 6px 12px; border-radius: 999px; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: {{ tag.bg }}; color: {{ tag.fg }};">{{ tag.label }}</span>
+            </sc-for>
+          </div>
+          <div style="margin-top: 20px; font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #c18a4a;">Tap for detail →</div>
+        </article>
+      </sc-for>
+      <article data-reveal style="background: rgba(26,28,43,0.8); backdrop-filter: blur(10px); border: 1px solid #292b31; border-radius: 14px; padding: 40px 32px 34px; display: flex; flex-direction: column; justify-content: center; gap: 14px;">
+        <div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 30px; font-weight: 700; line-height: 1; text-transform: uppercase; color: #f3f5fe;">Ask about tonight</div>
+        <p style="margin: 0; font-size: 13px; line-height: 1.7; color: #9397ab;">There's a nightly drink special that never makes it onto the printed menu. Ask whoever's behind the bar.</p>
+      </article>
+    </div>
+
+    <sc-if value="{{ activeDrink }}" hint-placeholder-val="{{ false }}">
+      <div data-drink-modal-backdrop onClick="{{ closeDrink }}" style="position: fixed; inset: 0; z-index: 200; background: rgba(10,11,17,0.72); backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 24px;">
+        <div onClick="{{ stop }}" style="width: 100%; max-width: 560px; max-height: 88vh; overflow-y: auto; background: #1a1c2b; border: 1px solid #3f424d; border-radius: 16px; box-shadow: 0 30px 80px rgba(0,0,0,0.6); padding: 44px 40px;">
+          <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 20px;">
+            <div style="font-family: 'Pinyon Script', cursive; font-size: 56px; line-height: 1; color: #f3f5fe;">{{ activeDrink.name }}</div>
+            <button onClick="{{ closeDrink }}" aria-label="Close" style="appearance: none; border: 1px solid #3f424d; background: transparent; color: #b2b6ca; width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 16px; line-height: 1; flex-shrink: 0;">×</button>
+          </div>
+          <p style="margin: 18px 0 0; font-size: 12px; line-height: 1.8; letter-spacing: .08em; text-transform: uppercase; color: #b2b6ca;">{{ activeDrink.desc }}</p>
+
+          <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px;">
+            <sc-for list="{{ activeDrink.tags }}" as="tag" hint-placeholder-count="2">
+              <span style="padding: 6px 12px; border-radius: 999px; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: {{ tag.bg }}; color: {{ tag.fg }};">{{ tag.label }}</span>
+            </sc-for>
+          </div>
+
+          <div style="margin-top: 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 18px 20px; border-radius: 10px; background: #161826; border: 1px solid #292b31;">
+            <div>
+              <div style="font-size: 9px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Glassware</div>
+              <div style="margin-top: 5px; font-size: 13px; color: #e9e9ed;">{{ activeDrink.glass }}</div>
+            </div>
+            <div>
+              <div style="font-size: 9px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Garnish</div>
+              <div style="margin-top: 5px; font-size: 13px; color: #e9e9ed;">{{ activeDrink.garnish }}</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 30px;">
+            <div style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #75798c; margin-bottom: 16px;">Flavor profile</div>
+            <sc-for list="{{ activeDrink.profile }}" as="p" hint-placeholder-count="4">
+              <div style="margin-bottom: 12px;">
+                <div style="display: flex; justify-content: space-between; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #cfd3e5; margin-bottom: 6px;"><span>{{ p.label }}</span><span style="color: #75798c;">{{ p.value }}/5</span></div>
+                <div style="height: 5px; border-radius: 999px; background: #292b31; overflow: hidden;">
+                  <div style="height: 100%; border-radius: 999px; background: linear-gradient(to right, #5d5294, #c18a4a); width: {{ p.pct }};"></div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+
+          <button onClick="{{ upgradeDrink }}" style="margin-top: 28px; width: 100%; appearance: none; cursor: pointer; padding: 15px 20px; border-radius: 999px; border: 1px solid #c18a4a; background: rgba(193,138,74,0.12); color: #e7c9a0; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; transition: background .25s ease;" style-hover="background: rgba(193,138,74,0.22);">{{ activeDrink.upgradeLabel }}</button>
+          <div style="min-height: 16px; margin-top: 10px; font-size: 12px; color: #d2cefd; text-align: center;">{{ upgradeStatus }}</div>
+        </div>
+      </div>
+    </sc-if>
+  </section>
+
+  <section id="beer" data-screen-label="Beer" style="position: relative; padding: 0 28px 172px; max-width: 1240px; margin: 0 auto;">
+    <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 20px;">03 — On tap &amp; in the cooler</div>
+    <h2 data-reveal style="margin: 0 0 56px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 96px); line-height: .9; text-transform: uppercase; color: #f3f5fe;">Beer</h2>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 56px;">
+      <div data-reveal>
+        <h3 style="margin: 0 0 6px; font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 40px; line-height: 1.1; color: #d2cefd;">Drafts</h3>
+        <div style="height: 1px; background: linear-gradient(to right, #3f424d, rgba(63,66,77,0) 90%); margin-bottom: 22px;"></div>
+        <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 11px;">
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Angry Orchard</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Avery White Rascal</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Cigar City Maduro Brown</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Cucumber Crush Sour</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Bootlegger's Golden Chaos</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$9</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Belching Beaver PB Stout</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Golden Road Mango Cart</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Green Flash IPA</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Guinness</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Lagunitas IPA</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Mother Earth Cali Creamin'</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Racer 5 IPA</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Stone Delicious IPA</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$9</span></li>
+        </ul>
+      </div>
+
+      <div data-reveal>
+        <h3 style="margin: 0 0 6px; font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 40px; line-height: 1.1; color: #d2cefd;">Bottles</h3>
+        <div style="height: 1px; background: linear-gradient(to right, #3f424d, rgba(63,66,77,0) 90%); margin-bottom: 22px;"></div>
+        <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 11px;">
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>805</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$6</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Blue Moon</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$5</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Bud Light</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$5</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Coors Light</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$5</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Corona</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$6</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Dos XX</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$6</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Michelob Ultra</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$5</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Modelo Especial</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$6</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Negra Modelo</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$6</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>O'Douls N/A</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$5</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Sculpin IPA</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$7</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Stella</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$6</span></li>
+        </ul>
+      </div>
+
+      <div data-reveal>
+        <h3 style="margin: 0 0 6px; font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 40px; line-height: 1.1; color: #d2cefd;">Cans &amp; Tall Boys</h3>
+        <div style="height: 1px; background: linear-gradient(to right, #3f424d, rgba(63,66,77,0) 90%); margin-bottom: 22px;"></div>
+        <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 11px;">
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>BL Strawberry Seltzer</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Budweiser Tall Boy</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$9</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Coors Banquet Tall Boy</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$9</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Pabst Blue Ribbon Tall Boy</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$9</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>Tecate Tall Boy</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$9</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>White Claw Black Cherry</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #cfd3e5;"><span>White Claw Mango</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$8</span></li>
+          <li style="display: flex; align-items: baseline; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #b5abfc;"><span>Rotating Seasonal Selection</span><span style="flex: 1; height: 1px; background: #292b31;"></span><span style="color: #9397ab;">$4</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="happy-hour" data-screen-label="Happy Hour" style="position: relative; background: #262a60; overflow: hidden;">
+    <div style="position: absolute; inset: 0; background: radial-gradient(70% 120% at 20% 0%, #353b80 0%, rgba(53,59,128,0) 65%);"></div>
+    <div data-cols style="position: relative; max-width: 1240px; margin: 0 auto; padding: 106px 28px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center;">
+      <div>
+        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5afe8; margin-bottom: 20px;">Daily · 8:00 PM – 10:30 PM</div>
+        <h2 data-reveal style="margin: 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 800; font-size: clamp(52px, 8vw, 148px); line-height: .84; text-transform: uppercase; color: #f5f4ff;">Happy<br>Hour</h2>
+      </div>
+      <div data-reveal style="display: grid; gap: 2px; background: rgba(233,233,237,0.14); border-radius: 14px; overflow: hidden;">
+        <div style="background: #262a60; padding: 26px 28px; display: flex; align-items: baseline; justify-content: space-between; gap: 20px;"><span style="font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #e7e5fe;">Domestic beer bottles</span><span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 38px; font-weight: 700; line-height: 1; color: #f5f4ff;">$3</span></div>
+        <div style="background: #262a60; padding: 26px 28px; display: flex; align-items: baseline; justify-content: space-between; gap: 20px;"><span style="font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #e7e5fe;">Imported beer bottles</span><span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 38px; font-weight: 700; line-height: 1; color: #f5f4ff;">$3</span></div>
+        <div style="background: #262a60; padding: 26px 28px; display: flex; align-items: baseline; justify-content: space-between; gap: 20px;"><span style="font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #e7e5fe;">Well drinks</span><span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 38px; font-weight: 700; line-height: 1; color: #f5f4ff;">$3</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" data-screen-label="Events" style="position: relative; padding: 172px 28px; max-width: 1240px; margin: 0 auto;">
+    <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; margin-bottom: 56px;">
+      <div>
+        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 20px;">04 — What's on</div>
+        <h2 data-reveal style="margin: 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 96px); line-height: .9; text-transform: uppercase; color: #f3f5fe;">Live music</h2>
+      </div>
+      <p data-reveal style="margin: 0; max-width: 40ch; font-size: 15px; line-height: 1.7; color: #9397ab;">Thursday through Sunday, 8:30 PM to 2 AM. Follow <a href="https://instagram.com/mividalocabar" target="_blank" rel="noopener">@mividalocabar</a> for the week's lineup.</p>
+    </div>
+
+    <div style="display: grid; gap: 2px; background: #292b31; border-radius: 14px; overflow: hidden; box-shadow: 0 0 0 1px #292b31;">
+      <sc-for list="{{ lineup }}" as="night" hint-placeholder-count="4">
+        <div data-reveal>
+          <button onClick="{{ toggleNight }}" data-key="{{ night.day }}" style="width: 100%; appearance: none; cursor: pointer; border: 0; text-align: left; background: {{ night.bg }}; padding: 26px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; transition: background .3s ease;">
+            <div style="display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap;">
+              <span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #b5abfc; width: 108px;">{{ night.day }}</span>
+              <span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 24px; font-weight: 600; text-transform: uppercase; color: #e9e9ed;">{{ night.artist }}</span>
+              <span style="padding: 5px 12px; border-radius: 999px; background: rgba(93,82,148,0.22); font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #c3b8f5;">{{ night.genre }}</span>
+            </div>
+            <span style="font-size: 20px; color: #75798c; transform: {{ night.rotate }}; transition: transform .3s ease; flex-shrink: 0;">⌄</span>
+          </button>
+          <sc-if value="{{ night.open }}" hint-placeholder-val="{{ false }}">
+            <div style="padding: 0 28px 28px; background: {{ night.bg }};">
+              <div style="height: 1px; background: linear-gradient(to right, #3f424d, rgba(63,66,77,0) 85%); margin-bottom: 18px;"></div>
+              <p style="margin: 0 0 16px; font-size: 14px; line-height: 1.7; color: #b2b6ca; max-width: 60ch;">{{ night.blurb }}</p>
+              <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+                <span style="font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #9397ab;">Doors 8:30 PM · Last call 2 AM</span>
+                <a href="https://instagram.com/mividalocabar" target="_blank" rel="noopener" style="font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #d2cefd;">@mividalocabar on Instagram →</a>
+              </div>
+            </div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="gallery" data-screen-label="Gallery" style="position: relative; padding: 0 28px 172px; max-width: 1240px; margin: 0 auto;">
+    <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 20px;">05 — The room</div>
+    <h2 data-reveal style="margin: 0 0 44px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 96px); line-height: .9; text-transform: uppercase; color: #f3f5fe;">Gallery</h2>
+    <div data-gallery style="display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 150px; gap: 12px;">
+      <figure data-reveal data-card style="margin: 0; grid-column: span 3; grid-row: span 2; border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .5s cubic-bezier(.16,1,.3,1);" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <img src="assets/gallery-band.png" alt="Live band on stage at Mi Vida Loca" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.16,1,.3,1); transform: scale(1.01);" style-hover="transform: scale(1.07);">
+      </figure>
+      <figure data-reveal data-card style="margin: 0; grid-column: span 3; grid-row: span 1; border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .5s cubic-bezier(.16,1,.3,1);" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <img src="assets/gallery-booth.png" alt="Red leather booths under the portrait wall" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.16,1,.3,1); transform: scale(1.01);" style-hover="transform: scale(1.07);">
+      </figure>
+      <figure data-reveal data-card style="margin: 0; grid-column: span 1; grid-row: span 2; border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .5s cubic-bezier(.16,1,.3,1);" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <img src="assets/gallery-cocktail.png" alt="Specialty cocktail garnished with an orchid" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.16,1,.3,1); transform: scale(1.01);" style-hover="transform: scale(1.07);">
+      </figure>
+      <figure data-reveal data-card style="margin: 0; grid-column: span 1; grid-row: span 2; border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .5s cubic-bezier(.16,1,.3,1);" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <img src="assets/gallery-ironwork.png" alt="Backlit ironwork screen in the lounge" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.16,1,.3,1); transform: scale(1.01);" style-hover="transform: scale(1.07);">
+      </figure>
+      <div data-reveal style="grid-column: span 1; grid-row: span 2; border-radius: 14px; background-color: #1a1c2b; background-image: repeating-linear-gradient(135deg, rgba(145,132,217,0.10) 0px, rgba(145,132,217,0.10) 1px, transparent 1px, transparent 9px); box-shadow: 0 0 0 1px #3f424d; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: .1em; color: #75798c;">EXTERIOR<br>SIGNAGE</span></div>
+      <figure data-reveal data-card style="margin: 0; grid-column: span 3; grid-row: span 1; border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .5s cubic-bezier(.16,1,.3,1);" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <img src="assets/gallery-piano.png" alt="Keys player under the stage light" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.16,1,.3,1); transform: scale(1.01);" style-hover="transform: scale(1.07);">
+      </figure>
+      <div data-reveal style="grid-column: span 3; grid-row: span 1; border-radius: 14px; background-color: #1a1c2b; background-image: repeating-linear-gradient(135deg, rgba(145,132,217,0.10) 0px, rgba(145,132,217,0.10) 1px, transparent 1px, transparent 9px); box-shadow: 0 0 0 1px #3f424d; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: .1em; color: #75798c;">CROWD — packed Friday</span></div>
+      <div data-reveal style="grid-column: span 3; grid-row: span 1; border-radius: 14px; background-color: #1a1c2b; background-image: repeating-linear-gradient(135deg, rgba(145,132,217,0.10) 0px, rgba(145,132,217,0.10) 1px, transparent 1px, transparent 9px); box-shadow: 0 0 0 1px #3f424d; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: .1em; color: #75798c;">DETAIL — bottle wall</span></div>
+    </div>
+    <p data-reveal style="margin: 20px 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #595d6c;">Three slots still open — exterior signage, a packed Friday, and the bottle wall.</p>
+  </section>
+
+  <section id="book" data-screen-label="Private Bookings" style="position: relative; padding: 0 28px 172px; max-width: 1240px; margin: 0 auto;">
+    <div data-cols style="border-radius: 14px; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);">
+      <div style="padding: 80px 64px;">
+        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 20px;">06 — Take the room</div>
+        <h2 data-reveal style="margin: 0 0 22px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(36px, 4.2vw, 68px); line-height: .92; text-transform: uppercase; color: #f3f5fe;">Private<br>bookings</h2>
+        <p data-reveal style="margin: 0 0 14px; font-size: 16px; line-height: 1.7; color: #b2b6ca; text-wrap: pretty;">Birthdays, release parties, industry nights, wraps. Tell us the date and the headcount and we'll tell you what the room can do.</p>
+        <p data-reveal style="margin: 0; font-size: 13px; line-height: 1.7; color: #75798c;">We don't take table reservations for regular nights — this form is for buying out the space or a section of it.</p>
+        <div data-reveal style="margin-top: 34px; display: flex; align-items: center; gap: 12px;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background: #9184d9; animation: mvl-pulse 2.4s ease-in-out infinite;"></span>
+          <span style="font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #9397ab;">We reply within 48 hours</span>
+        </div>
+      </div>
+      <div style="padding: 80px 64px; background: #232532;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 26px;">
+          <sc-for list="{{ bookingSteps }}" as="s" hint-placeholder-count="3">
+            <div style="display: flex; align-items: center; gap: 10px; flex: {{ s.grow }};">
+              <div style="width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; background: {{ s.bg }}; color: {{ s.fg }}; border: 1px solid {{ s.border }};">{{ s.num }}</div>
+              <span style="font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: {{ s.labelColor }};">{{ s.label }}</span>
+              <sc-if value="{{ s.showLine }}" hint-placeholder-val="{{ true }}"><div style="flex: 1; height: 1px; background: #3f424d;"></div></sc-if>
+            </div>
+          </sc-for>
+        </div>
+
+        <sc-if value="{{ step1 }}" hint-placeholder-val="{{ true }}">
+          <div style="display: grid; gap: 16px;">
+            <label style="display: grid; gap: 7px;"><span style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9397ab;">What's the occasion</span><input value="{{ booking.occasion }}" onChange="{{ setOccasion }}" type="text" placeholder="Birthday, release party, industry night…" style="width: 100%; padding: 13px 14px; border-radius: 8px; border: 1px solid #3f424d; background: #161826; color: #e9e9ed; font-family: inherit; font-size: 14px; transition: border-color .25s ease;" style-focus="border-color: #9184d9;"></label>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <label style="display: grid; gap: 7px;"><span style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9397ab;">Date</span><input value="{{ booking.date }}" onChange="{{ setDate }}" type="date" style="width: 100%; padding: 13px 14px; border-radius: 8px; border: 1px solid #3f424d; background: #161826; color: #e9e9ed; font-family: inherit; font-size: 14px; color-scheme: dark; transition: border-color .25s ease;" style-focus="border-color: #9184d9;"></label>
+              <label style="display: grid; gap: 7px;"><span style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9397ab;">Estimated headcount</span><input value="{{ booking.headcount }}" onChange="{{ setHeadcount }}" type="number" min="1" placeholder="e.g. 40" style="width: 100%; padding: 13px 14px; border-radius: 8px; border: 1px solid #3f424d; background: #161826; color: #e9e9ed; font-family: inherit; font-size: 14px; transition: border-color .25s ease;" style-focus="border-color: #9184d9;"></label>
+            </div>
+            <button onClick="{{ bookingNext }}" style="margin-top: 6px; appearance: none; cursor: pointer; padding: 15px 30px; border-radius: 999px; border: 1px solid #9184d9; background: transparent; color: #d2cefd; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;" style-hover="background: rgba(145,132,217,0.18); color: #f5f4ff;">Continue →</button>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ step2 }}" hint-placeholder-val="{{ false }}">
+          <div style="display: grid; gap: 12px;">
+            <span style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9397ab;">Beverage package</span>
+            <sc-for list="{{ packages }}" as="pkg" hint-placeholder-count="3">
+              <button onClick="{{ pickPackage }}" data-key="{{ pkg.key }}" style="width: 100%; text-align: left; appearance: none; cursor: pointer; padding: 16px 18px; border-radius: 10px; background: {{ pkg.bg }}; border: 1px solid {{ pkg.border }}; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+                <span>
+                  <span style="display: block; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 16px; font-weight: 700; text-transform: uppercase; color: #e9e9ed;">{{ pkg.name }}</span>
+                  <span style="display: block; margin-top: 3px; font-size: 12px; color: #9397ab;">{{ pkg.desc }}</span>
+                </span>
+                <span style="font-size: 15px; font-weight: 700; color: #d2cefd; flex-shrink: 0;">{{ pkg.price }}</span>
+              </button>
+            </sc-for>
+            <div style="display: flex; gap: 12px; margin-top: 6px;">
+              <button onClick="{{ bookingBack }}" style="appearance: none; cursor: pointer; padding: 15px 24px; border-radius: 999px; border: 1px solid #3f424d; background: transparent; color: #b2b6ca; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;" style-hover="border-color: #75798c; color: #e9e9ed;">← Back</button>
+              <button onClick="{{ bookingNext }}" style="flex: 1; appearance: none; cursor: pointer; padding: 15px 30px; border-radius: 999px; border: 1px solid #9184d9; background: transparent; color: #d2cefd; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;" style-hover="background: rgba(145,132,217,0.18); color: #f5f4ff;">Continue →</button>
+            </div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ step3 }}" hint-placeholder-val="{{ false }}">
+          <form onSubmit="{{ submitBooking }}" style="display: grid; gap: 16px;">
+            <div style="padding: 18px 20px; border-radius: 10px; background: #161826; border: 1px solid #292b31; font-size: 13px; line-height: 1.8; color: #b2b6ca;">
+              <div><strong style="color: #e9e9ed;">{{ booking.occasion }}</strong></div>
+              <div>{{ booking.date }} · {{ booking.headcount }} guests · {{ packageLabel }}</div>
+            </div>
+            <label style="display: grid; gap: 7px;"><span style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9397ab;">Name</span><input name="fullname" type="text" required="required" style="width: 100%; padding: 13px 14px; border-radius: 8px; border: 1px solid #3f424d; background: #161826; color: #e9e9ed; font-family: inherit; font-size: 14px; transition: border-color .25s ease;" style-focus="border-color: #9184d9;"></label>
+            <label style="display: grid; gap: 7px;"><span style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9397ab;">Email</span><input name="email" type="email" required="required" style="width: 100%; padding: 13px 14px; border-radius: 8px; border: 1px solid #3f424d; background: #161826; color: #e9e9ed; font-family: inherit; font-size: 14px; transition: border-color .25s ease;" style-focus="border-color: #9184d9;"></label>
+            <div style="display: flex; gap: 12px;">
+              <button type="button" onClick="{{ bookingBack }}" style="appearance: none; cursor: pointer; padding: 15px 24px; border-radius: 999px; border: 1px solid #3f424d; background: transparent; color: #b2b6ca; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;" style-hover="border-color: #75798c; color: #e9e9ed;">← Back</button>
+              <button type="submit" style="flex: 1; appearance: none; cursor: pointer; padding: 15px 30px; border-radius: 999px; border: 1px solid #9184d9; background: transparent; color: #d2cefd; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;" style-hover="background: rgba(145,132,217,0.18); color: #f5f4ff;">Send inquiry</button>
+            </div>
+            <div style="min-height: 18px; font-size: 12px; color: #b5abfc;">{{ bookingStatus }}</div>
+          </form>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+
+  <section id="find" data-screen-label="Find Us" style="position: relative; padding: 0 28px 172px; max-width: 1240px; margin: 0 auto;">
+    <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 20px;">07 — Get here</div>
+    <h2 data-reveal style="margin: 0 0 48px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 96px); line-height: .9; text-transform: uppercase; color: #f3f5fe;">Find us</h2>
+
+    <div data-cols style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 48px; align-items: start;">
+      <div data-reveal>
+        <div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 34px; font-weight: 600; line-height: 1.1; text-transform: uppercase; color: #e9e9ed;">912 Williamson Ave<br>Fullerton, CA 92832</div>
+        <a href="https://maps.google.com/?q=912+Williamson+Ave,+Fullerton,+CA+92832" target="_blank" rel="noopener" style="margin-top: 24px; display: inline-block; padding: 14px 28px; border-radius: 999px; border: 1px solid #9184d9; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #d2cefd; text-decoration: none; transition: background .25s ease;" style-hover="background: rgba(145,132,217,0.18);">Open in Maps</a>
+
+        <div style="margin-top: 44px; display: grid; gap: 0;">
+          <div style="display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid #292b31;"><span style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #cfd3e5;">Thursday</span><span style="font-size: 12px; color: #9397ab;">8:30 PM – 2 AM</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid #292b31;"><span style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #cfd3e5;">Friday</span><span style="font-size: 12px; color: #9397ab;">8:30 PM – 2 AM</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid #292b31;"><span style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #cfd3e5;">Saturday</span><span style="font-size: 12px; color: #9397ab;">8:30 PM – 2 AM</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid #292b31;"><span style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #cfd3e5;">Sunday</span><span style="font-size: 12px; color: #9397ab;">8:30 PM – 2 AM</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid #292b31;"><span style="font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #595d6c;">Monday – Wednesday</span><span style="font-size: 12px; color: #595d6c;">Closed</span></div>
+        </div>
+
+        <div style="margin-top: 34px; display: flex; flex-wrap: wrap; gap: 10px;">
+          <span style="padding: 8px 14px; border-radius: 999px; background: #2b2741; font-size: 10px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #d2cefd;">Great cocktails</span>
+          <span style="padding: 8px 14px; border-radius: 999px; background: #2b2741; font-size: 10px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #d2cefd;">Live music</span>
+          <span style="padding: 8px 14px; border-radius: 999px; background: #292b31; font-size: 10px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #9397ab;">No reservations</span>
+        </div>
+      </div>
+
+      <div data-reveal style="border-radius: 14px; overflow: hidden; box-shadow: 0 0 0 1px #3f424d; background: #1a1c2b;">
+        <iframe title="Map to Mi Vida Loca, 912 Williamson Ave, Fullerton CA" src="https://www.google.com/maps?q=912%20Williamson%20Ave%2C%20Fullerton%2C%20CA%2092832&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" style="display: block; width: 100%; height: 440px; border: 0; filter: invert(0.92) hue-rotate(190deg) saturate(0.6) brightness(0.95);"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="merch" data-screen-label="Merch" style="position: relative; padding: 0 28px 172px; max-width: 1240px; margin: 0 auto;">
+    <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; margin-bottom: 44px;">
+      <div>
+        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5abfc; margin-bottom: 20px;">08 — Wear it</div>
+        <h2 data-reveal style="margin: 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 96px); line-height: .9; text-transform: uppercase; color: #f3f5fe;">Merch</h2>
+      </div>
+      <p data-reveal style="margin: 0; max-width: 34ch; font-size: 15px; line-height: 1.7; color: #9397ab;">Behind the bar, cash or card. Online store coming.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;">
+      <article data-reveal data-card style="border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .35s ease;" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <div style="height: 250px; background-color: #161826; background-image: repeating-linear-gradient(135deg, rgba(145,132,217,0.10) 0px, rgba(145,132,217,0.10) 1px, transparent 1px, transparent 9px); display: flex; align-items: center; justify-content: center;"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: .1em; color: #75798c;">PRODUCT SHOT</span></div>
+        <div style="padding: 22px 24px 26px; display: flex; align-items: baseline; justify-content: space-between; gap: 16px;"><span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 24px; font-weight: 600; text-transform: uppercase; color: #e9e9ed;">Crest Tee</span><span style="font-size: 13px; color: #9397ab;">Price TBC</span></div>
+      </article>
+      <article data-reveal data-card style="border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .35s ease;" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <div style="height: 250px; background-color: #161826; background-image: repeating-linear-gradient(135deg, rgba(145,132,217,0.10) 0px, rgba(145,132,217,0.10) 1px, transparent 1px, transparent 9px); display: flex; align-items: center; justify-content: center;"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: .1em; color: #75798c;">PRODUCT SHOT</span></div>
+        <div style="padding: 22px 24px 26px; display: flex; align-items: baseline; justify-content: space-between; gap: 16px;"><span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 24px; font-weight: 600; text-transform: uppercase; color: #e9e9ed;">Snapback</span><span style="font-size: 13px; color: #9397ab;">Price TBC</span></div>
+      </article>
+      <article data-reveal data-card style="border-radius: 14px; overflow: hidden; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; transition: box-shadow .35s ease;" style-hover="box-shadow: 0 0 0 1px #5d5294, 0 16px 40px rgba(0,0,0,0.5);">
+        <div style="height: 250px; background-color: #161826; background-image: repeating-linear-gradient(135deg, rgba(145,132,217,0.10) 0px, rgba(145,132,217,0.10) 1px, transparent 1px, transparent 9px); display: flex; align-items: center; justify-content: center;"><span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: .1em; color: #75798c;">PRODUCT SHOT</span></div>
+        <div style="padding: 22px 24px 26px; display: flex; align-items: baseline; justify-content: space-between; gap: 16px;"><span style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 24px; font-weight: 600; text-transform: uppercase; color: #e9e9ed;">Shot Glass</span><span style="font-size: 13px; color: #9397ab;">Price TBC</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="newsletter" data-screen-label="Newsletter" style="position: relative; padding: 0 28px 172px; max-width: 1240px; margin: 0 auto;">
+    <div data-reveal data-cols style="border-radius: 14px; background: #1a1c2b; box-shadow: 0 0 0 1px #3f424d; padding: 80px 64px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 54px; align-items: center;">
+      <div>
+        <h2 style="margin: 0 0 14px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 58px); line-height: .95; text-transform: uppercase; color: #f3f5fe;">Know before<br>everyone else</h2>
+        <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #9397ab; text-wrap: pretty;">Lineups, one-off specials and the nights we don't announce anywhere else. One email a week, never more.</p>
+      </div>
+      <form onSubmit="{{ submitNewsletter }}" style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <input name="email" type="email" required="required" placeholder="you@email.com" style="flex: 1; min-width: 200px; padding: 15px 16px; border-radius: 999px; border: 1px solid #3f424d; background: #161826; color: #e9e9ed; font-family: inherit; font-size: 14px; transition: border-color .25s ease;" style-focus="border-color: #9184d9;">
+        <button type="submit" style="appearance: none; cursor: pointer; padding: 15px 30px; border-radius: 999px; border: 1px solid #9184d9; background: transparent; color: #d2cefd; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; transition: background .25s ease, color .25s ease;" style-hover="background: rgba(145,132,217,0.18); color: #f5f4ff;">Sign up</button>
+        <div style="flex-basis: 100%; min-height: 18px; font-size: 12px; color: #b5abfc;">{{ newsletterStatus }}</div>
+      </form>
+    </div>
+  </section>
+
+  <footer style="position: relative; border-top: 1px solid #292b31; padding: 74px 28px 40px;">
+    <div data-footer-grid style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 48px;">
+      <div>
+        <img src="assets/logo.png" alt="Mi Vida Loca" style="width: 84px; height: 84px; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 1px #3f424d;">
+        <div style="margin-top: 20px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 30px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; line-height: 1; color: #e9e9ed;">Mi Vida Loca</div>
+        <div style="margin-top: 8px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #595d6c;">Bar &amp; Lounge</div>
+      </div>
+      <div>
+        <div style="font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #595d6c; margin-bottom: 16px;">Menu</div>
+        <div style="display: grid; gap: 9px;">
+          <a href="#cocktails" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Cocktails</a>
+          <a href="#beer" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Beer</a>
+          <a href="#happy-hour" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Happy hour</a>
+          <a href="#merch" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Merch</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #595d6c; margin-bottom: 16px;">Visit</div>
+        <div style="display: grid; gap: 9px;">
+          <a href="#events" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Live music</a>
+          <a href="#gallery" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Gallery</a>
+          <a href="#book" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Private bookings</a>
+          <a href="#find" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">Hours &amp; directions</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #595d6c; margin-bottom: 16px;">Contact</div>
+        <div style="display: grid; gap: 9px;">
+          <a href="https://instagram.com/mividalocabar" target="_blank" rel="noopener" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">@mividalocabar</a>
+          <a href="https://maps.google.com/?q=912+Williamson+Ave,+Fullerton,+CA+92832" target="_blank" rel="noopener" style="font-size: 13px; color: #b2b6ca; text-decoration: none;" style-hover="color: #e9e9ed;">912 Williamson Ave<br>Fullerton, CA 92832</a>
+        </div>
+      </div>
+    </div>
+    <div style="max-width: 1240px; margin: 54px auto 0; padding-top: 24px; border-top: 1px solid #292b31; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #595d6c;">
+      <span>© 2026 Mi Vida Loca Bar &amp; Lounge</span>
+      <span>Must be 21+ with valid ID</span>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showMerch&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;filmGrain&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Atmosphere&quot;},&quot;smoothScroll&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Atmosphere&quot;}}">
+class Component extends DCLogic {
+  state = { loading: true, bookingStatus: '', newsletterStatus: '', activeKey: null, upgradeStatus: '', openNight: 'Thursday', bookingStep: 1, booking: { occasion: '', headcount: '', date: '', package: '' } };
+
+  nightsData = [
+    { day: 'Thursday', artist: 'Live DJ Set', genre: 'Latin House', blurb: "Open decks into the weekend — Latin house and reggaetón, no cover before 10." },
+    { day: 'Friday', artist: 'Live Band + DJ', genre: 'Cumbia / Top 40', blurb: 'A live band opens the night, DJ takes over after 11. Our busiest night — come early.' },
+    { day: 'Saturday', artist: 'Featured Live Act', genre: 'Banda / Reggaetón', blurb: 'Rotating featured acts and guest DJs. Follow Instagram for the week\u2019s name.' },
+    { day: 'Sunday', artist: 'Sunday Session', genre: 'R&B / Old School', blurb: 'A slower, sing-along night to close the week. Same doors, same last call.' }
+  ];
+
+  cocktails = [
+    { key: 'vampira', name: 'La Vampira', desc: 'Cazadores Blanco Tequila, Triple Sec, Blood Orange, Pineapple, Lime & Tajín Rim',
+      tags: [{ label: 'Citrus', bg: 'rgba(217,148,60,0.16)', fg: '#e8b673' }, { label: 'Spicy', bg: 'rgba(196,74,74,0.16)', fg: '#e79a9a' }],
+      glass: 'Rocks glass, salted-tajín rim', garnish: 'Blood orange wheel, lime wedge',
+      profile: [{ label: 'Sweet', value: 3 }, { label: 'Sour', value: 4 }, { label: 'Bitter', value: 1 }, { label: 'Strong', value: 3 }],
+      upgradeLabel: 'Upgrade tequila to Don Julio Blanco for +$4' },
+    { key: 'escandalo', name: 'Escandalo', desc: 'El Silencio Mezcal, Ancho Reyes Chile, Grapefruit, Lime, Agave, Chamoy & Squirt',
+      tags: [{ label: 'Smoky', bg: 'rgba(150,110,70,0.18)', fg: '#d3ab7f' }, { label: 'Spicy', bg: 'rgba(196,74,74,0.16)', fg: '#e79a9a' }, { label: 'Citrus', bg: 'rgba(217,148,60,0.16)', fg: '#e8b673' }],
+      glass: 'Chamoy-rimmed rocks glass', garnish: 'Tajín, grapefruit peel',
+      profile: [{ label: 'Sweet', value: 2 }, { label: 'Sour', value: 3 }, { label: 'Bitter', value: 3 }, { label: 'Strong', value: 4 }],
+      upgradeLabel: 'Upgrade mezcal to Del Maguey Vida for +$5' },
+    { key: 'santeria', name: 'Santeria', desc: 'Empress 1908 Gin, Luxardo, Raspberry & Lemon',
+      tags: [{ label: 'Herbaceous', bg: 'rgba(93,82,148,0.2)', fg: '#c3b8f5' }, { label: 'Berry Sweet', bg: 'rgba(196,90,140,0.18)', fg: '#eaa8c6' }],
+      glass: 'Coupe', garnish: 'Fresh raspberries, lemon twist',
+      profile: [{ label: 'Sweet', value: 4 }, { label: 'Sour', value: 3 }, { label: 'Bitter', value: 1 }, { label: 'Strong', value: 2 }],
+      upgradeLabel: 'Upgrade to barrel-aged Empress for +$4' },
+    { key: 'comolaflor', name: 'Como La Flor', desc: 'Appleton Estate Rum, Lillet Blanc, Orgeat, Pineapple, Lemon & Meyers Dark Rum Float',
+      tags: [{ label: 'Citrus', bg: 'rgba(217,148,60,0.16)', fg: '#e8b673' }, { label: 'Smoky', bg: 'rgba(150,110,70,0.18)', fg: '#d3ab7f' }],
+      glass: 'Hurricane glass', garnish: 'Pineapple frond, dark rum float',
+      profile: [{ label: 'Sweet', value: 4 }, { label: 'Sour', value: 2 }, { label: 'Bitter', value: 1 }, { label: 'Strong', value: 3 }],
+      upgradeLabel: 'Upgrade to Appleton Estate 12yr for +$5' },
+    { key: 'cucuy', name: 'El Cucuy', desc: 'Wild Turkey 101, St. Germain Elderflower, Lime, Honey, Angostura & Ginger Beer',
+      tags: [{ label: 'Herbaceous', bg: 'rgba(94,163,150,0.16)', fg: '#93cdc0' }, { label: 'Citrus', bg: 'rgba(217,148,60,0.16)', fg: '#e8b673' }],
+      glass: 'Copper mug, over crushed ice', garnish: 'Candied ginger, lime wheel',
+      profile: [{ label: 'Sweet', value: 2 }, { label: 'Sour', value: 2 }, { label: 'Bitter', value: 2 }, { label: 'Strong', value: 5 }],
+      upgradeLabel: "Upgrade to Wild Turkey Rare Breed for +$6" }
+  ].map((d) => ({ ...d, profile: d.profile.map((p) => ({ ...p, pct: (p.value / 5 * 100) + '%' })) }));
+
+  q(s) { return document.querySelector(s); }
+  qa(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+
+  packagesData = [
+    { key: 'well', name: 'Well & Beer Package', desc: 'Open well drinks and domestic beer for your group', price: '$28/head' },
+    { key: 'signature', name: 'Signature Cocktail Package', desc: 'The five specialty cocktails, unlimited', price: '$38/head' },
+    { key: 'full', name: 'Full Bar Buyout', desc: 'Full top-shelf bar, dedicated bartender', price: '$55/head' }
+  ];
+
+  renderVals() {
+    const active = this.cocktails.find((d) => d.key === this.state.activeKey) || null;
+    const step = this.state.bookingStep;
+    const stepMeta = [
+      { num: 1, label: 'Details' }, { num: 2, label: 'Package' }, { num: 3, label: 'Confirm' }
+    ].map((s) => ({
+      ...s, grow: s.num < 3 ? 1 : 0, showLine: s.num < 3,
+      bg: s.num <= step ? '#9184d9' : 'transparent', border: s.num <= step ? '#9184d9' : '#3f424d',
+      fg: s.num <= step ? '#161826' : '#75798c', labelColor: s.num === step ? '#e9e9ed' : '#75798c'
+    }));
+    const chosenPkg = this.packagesData.find((p) => p.key === this.state.booking.package);
+    return {
+      loading: this.state.loading,
+      bookingStep: step, step1: step === 1, step2: step === 2, step3: step === 3,
+      bookingSteps: stepMeta,
+      booking: this.state.booking,
+      packages: this.packagesData.map((p) => ({ ...p, bg: p.key === this.state.booking.package ? 'rgba(145,132,217,0.14)' : '#161826', border: p.key === this.state.booking.package ? '#9184d9' : '#292b31' })),
+      packageLabel: chosenPkg ? chosenPkg.name : 'No package selected',
+      cocktails: this.cocktails,
+      activeDrink: active,
+      upgradeStatus: this.state.upgradeStatus,
+      stop: (e) => e.stopPropagation(),
+      lineup: this.nightsData.map((n) => ({ ...n, open: n.day === this.state.openNight, bg: n.day === this.state.openNight ? '#1c1e2e' : '#161826', rotate: n.day === this.state.openNight ? 'rotate(180deg)' : 'rotate(0deg)' })),
+      toggleNight: (e) => {
+        const day = e.currentTarget.getAttribute('data-key');
+        this.setState({ openNight: this.state.openNight === day ? null : day });
+      },
+      bookingStep: this.state.bookingStep,
+      booking: this.state.booking,
+      setOccasion: (e) => this.setState({ booking: { ...this.state.booking, occasion: e.currentTarget.value } }),
+      setHeadcount: (e) => this.setState({ booking: { ...this.state.booking, headcount: e.currentTarget.value } }),
+      setDate: (e) => this.setState({ booking: { ...this.state.booking, date: e.currentTarget.value } }),
+      pickPackage: (e) => this.setState({ booking: { ...this.state.booking, package: e.currentTarget.getAttribute('data-key') } }),
+      bookingNext: () => this.setState({ bookingStep: Math.min(3, this.state.bookingStep + 1) }),
+      bookingBack: () => this.setState({ bookingStep: Math.max(1, this.state.bookingStep - 1) }),
+      openDrink: (e) => {
+        const key = e.currentTarget.getAttribute('data-key');
+        this.setState({ activeKey: key, upgradeStatus: '' });
+      },
+      closeDrink: () => this.setState({ activeKey: null, upgradeStatus: '' }),
+      upgradeDrink: () => this.setState({ upgradeStatus: 'Added — your bartender will make the swap.' }),
+      bookingStatus: this.state.bookingStatus,
+      newsletterStatus: this.state.newsletterStatus,
+      submitBooking: (e) => {
+        e.preventDefault();
+        const f = e.currentTarget;
+        const raw = f.fullname && f.fullname.value ? f.fullname.value.trim() : '';
+        const first = raw ? raw.split(' ')[0] : 'friend';
+        this.setState({ bookingStatus: 'Got it, ' + first + '. We\u2019ll come back to you within 48 hours. (Demo form \u2014 wire to a real endpoint before launch.)', bookingStep: 3 });
+        f.reset();
+      },
+      submitNewsletter: (e) => {
+        e.preventDefault();
+        e.currentTarget.reset();
+        this.setState({ newsletterStatus: 'You\u2019re on the list. (Demo form \u2014 connect your provider before launch.)' });
+      }
+    };
+  }
+
+  componentDidMount() {
+    this.mobile = window.matchMedia('(max-width: 900px)').matches;
+    this.narrow = window.matchMedia('(max-width: 767px)').matches;
+    this.applyResponsive();
+    this.applyProps();
+    this.setupPreloader();
+    this.setupReveals();
+    this.setupCards();
+    this.setupScroll();
+    this._onResize = () => {
+      this.narrow = window.matchMedia('(max-width: 767px)').matches;
+      this.mobile = window.matchMedia('(max-width: 900px)').matches;
+      this.applyResponsive();
+      this.applyProps();
+      this.onScroll();
+    };
+    window.addEventListener('resize', this._onResize);
+  }
+
+  // The host re-renders freely, which restores template style attributes —
+  // re-assert everything the DOM layer owns after each commit.
+  componentDidUpdate() {
+    this.applyResponsive();
+    this.applyProps();
+    this.onScroll();
+    this.ensurePlaying();
+  }
+
+  componentWillUnmount() {
+    if (this._io) this._io.disconnect();
+    if (this._onScrollBound) {
+      window.removeEventListener('scroll', this._onScrollBound);
+      document.removeEventListener('scroll', this._onScrollBound, { capture: true });
+    }
+    if (this._onResize) window.removeEventListener('resize', this._onResize);
+    if (this._loop) cancelAnimationFrame(this._loop);
+    if (this._lenis) { try { this._lenis.destroy(); } catch (e) {} this._lenis = null; }
+    this.qa('[data-reveal]').forEach((el) => { el.style.opacity = ''; el.style.transform = ''; el.style.transition = ''; });
+  }
+
+  /* ---------- responsive (inline-style system, so breakpoints live here) ---------- */
+
+  applyResponsive() {
+    const narrow = this.narrow;
+    this.qa('[data-cols]').forEach((el) => {
+      el.style.gridTemplateColumns = narrow ? 'minmax(0, 1fr)' : '';
+      el.style.gap = narrow ? '40px' : '';
+    });
+    const g = this.q('[data-gallery]');
+    if (g) g.style.gridTemplateColumns = narrow ? 'repeat(2, 1fr)' : 'repeat(6, 1fr)';
+    const fg = this.q('[data-footer-grid]');
+    if (fg) fg.style.gridTemplateColumns = narrow ? 'minmax(0, 1fr) minmax(0, 1fr)' : '';
+    const links = this.q('[data-nav-links]');
+    if (links) {
+      Array.prototype.forEach.call(links.children, (a, i) => {
+        a.style.display = this.mobile && i < links.children.length - 1 ? 'none' : '';
+      });
+    }
+    this.qa('#book [style*="padding: 80px 64px"], #newsletter [style*="padding: 80px 64px"]').forEach((el) => {
+      el.style.padding = narrow ? '48px 26px' : '';
+    });
+  }
+
+  applyProps() {
+    const merch = this.q('#merch');
+    if (merch) merch.style.display = (this.props.showMerch === false) ? 'none' : 'block';
+    const grain = this.q('[data-grain]');
+    if (grain) grain.style.display = (this.props.filmGrain === false) ? 'none' : 'block';
+  }
+
+  /* ---------- hero ---------- */
+
+  // React writes `muted` as an attribute, not the property autoplay policy reads,
+  // so playback gets kicked again on load and on the first gesture.
+  ensurePlaying() {
+    const v = this.q('[data-loop-video]');
+    if (!v) return;
+    v.muted = true;
+    v.defaultMuted = true;
+    v.loop = true;
+    v.playsInline = true;
+    if (v.paused) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+  }
+
+  heroIntro() {
+    const g = window.gsap;
+    const els = ['[data-mq-logo]', '[data-mq-title]', '[data-mq-sub]', '[data-mq-cta]'].map((s) => this.q(s)).filter(Boolean);
+    if (!els.length) return;
+    if (!g || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      els.forEach((e) => { e.style.opacity = '1'; });
+      return;
+    }
+    g.killTweensOf(els);
+    g.fromTo(els,
+      { opacity: 0, y: 54, filter: 'blur(10px)' },
+      { opacity: 1, y: 0, filter: 'blur(0px)', duration: 1.25, ease: 'power3.out', stagger: 0.1, clearProps: 'opacity,transform,filter' }
+    );
+  }
+
+  /* ---------- reveals ---------- */
+
+  setupReveals() {
+    const els = this.qa('[data-reveal]');
+    if (!els.length) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+
+    els.forEach((el) => {
+      el.style.opacity = '0';
+      el.style.transform = 'translate3d(0,34px,0)';
+      el.style.transition = 'opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1)';
+      el.style.willChange = 'opacity, transform';
+    });
+
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const sibs = el.parentElement ? Array.prototype.filter.call(el.parentElement.children, (c) => c.hasAttribute('data-reveal')) : [el];
+        const i = Math.max(0, sibs.indexOf(el));
+        el.style.transitionDelay = Math.min(i * 70, 350) + 'ms';
+        el.style.opacity = '1';
+        el.style.transform = 'translate3d(0,0,0)';
+        this._io.unobserve(el);
+        setTimeout(() => { el.style.willChange = 'auto'; }, 1300);
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+
+    els.forEach((el) => this._io.observe(el));
+
+    setTimeout(() => {
+      els.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight && r.bottom > 0) {
+          el.style.opacity = '1';
+          el.style.transform = 'translate3d(0,0,0)';
+          this._io.unobserve(el);
+        }
+      });
+    }, 260);
+  }
+
+  setupCards() {
+    const g = window.gsap;
+    if (!g) return;
+    this.qa('[data-card]').forEach((el) => {
+      el.addEventListener('mouseenter', () => g.to(el, { y: -6, duration: 0.45, ease: 'power2.out', overwrite: 'auto' }));
+      el.addEventListener('mouseleave', () => g.to(el, { y: 0, duration: 0.45, ease: 'power2.out', overwrite: 'auto' }));
+    });
+  }
+
+  /* ---------- scroll ---------- */
+
+  setupScroll() {
+    this._onScrollBound = () => this.onScroll();
+    // The host may scroll <body> rather than the window, so listen in the
+    // capture phase on the document — that catches every scroller.
+    document.addEventListener('scroll', this._onScrollBound, { capture: true, passive: true });
+    window.addEventListener('scroll', this._onScrollBound, { passive: true });
+
+    this.ensurePlaying();
+    const v = this.q('[data-loop-video]');
+    if (v) ['loadeddata', 'canplay'].forEach((ev) => v.addEventListener(ev, () => this.ensurePlaying(), { once: true }));
+    ['pointerdown', 'keydown', 'touchstart'].forEach((ev) => {
+      document.addEventListener(ev, () => this.ensurePlaying(), { once: true, passive: true });
+    });
+
+    this.setupLenis();
+    this.onScroll();
+    this.startFrameLoop();
+  }
+
+  // Lenis carries the whole page on an eased scroll — the single biggest
+  // contributor to how expensive the scrolling feels.
+  setupLenis() {
+    const L = window.Lenis || (window.lenis && window.lenis.Lenis);
+    if (!L || this._lenis) return;
+    if (this.props.smoothScroll === false) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    try {
+      this._lenis = new L({ duration: 1.15, lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.95, touchMultiplier: 1.5 });
+      document.documentElement.style.scrollBehavior = 'auto';
+    } catch (e) { this._lenis = null; }
+  }
+
+  // One rAF loop drives everything, so the cinematics track whichever thing
+  // is actually scrolling (window, body, Lenis) instead of guessing.
+  startFrameLoop() {
+    const tick = (t) => {
+      this._loop = requestAnimationFrame(tick);
+      if (this._lenis) { try { this._lenis.raf(t); } catch (e) {} }
+      const y = this.scrollY();
+      if (y !== this._lastY) { this._lastY = y; this.onScroll(); }
+    };
+    this._loop = requestAnimationFrame(tick);
+  }
+
+  // Scroll offset that works whether the window, <body> or a wrapper scrolls.
+  scrollY() {
+    const top = this.q('#top');
+    if (top) return Math.max(0, -top.getBoundingClientRect().top);
+    return window.scrollY || window.pageYOffset || 0;
+  }
+
+  onScroll() {
+    const y = this.scrollY();
+    const vh = Math.max(1, window.innerHeight);
+
+    const nav = this.q('[data-nav]');
+    if (nav) {
+      const on = y > 60;
+      nav.style.background = on ? 'rgba(22,24,38,0.82)' : 'transparent';
+      nav.style.backdropFilter = on ? 'blur(16px)' : 'none';
+      nav.style.webkitBackdropFilter = on ? 'blur(16px)' : 'none';
+      nav.style.boxShadow = on ? '0 1px 0 0 #292b31' : 'none';
+      nav.style.padding = on ? '11px 28px' : '16px 28px';
+    }
+
+    if (this.narrow) return;
+
+    // Cinematic exit: the film keeps running while the camera pushes in and
+    // the copy lifts away — the hero dissolves rather than scrolling off.
+    const p = Math.max(0, Math.min(1, y / vh));
+
+    const logo = this.q('[data-mq-logo]');
+    if (logo) logo.style.marginTop = (p * 74).toFixed(1) + 'px';
+
+    const content = this.q('[data-mq-content]');
+    if (content) {
+      content.style.opacity = (1 - Math.min(1, p * 1.35)).toFixed(3);
+      content.style.transform = 'translate3d(0,' + (p * -70).toFixed(1) + 'px,0)';
+    }
+
+    const vid = this.q('[data-loop-video]');
+    if (vid) {
+      vid.style.opacity = (0.34 - p * 0.16).toFixed(3);
+      vid.style.filter = 'saturate(' + (0.7 - p * 0.3).toFixed(3) + ') contrast(' + (1.1 + p * 0.1).toFixed(3) + ')';
+    }
+  }
+
+  /* ---------- preloader ---------- */
+
+  setupPreloader() {
+    let pct = 0, finished = false;
+    const tick = setInterval(() => {
+      pct = Math.min(pct + Math.random() * 16, 92);
+      const bar = this.q('[data-preload-bar]');
+      if (bar) bar.style.width = pct + '%';
+    }, 170);
+    const done = () => {
+      if (finished) return;
+      finished = true;
+      clearInterval(tick);
+      const bar = this.q('[data-preload-bar]');
+      if (bar) bar.style.width = '100%';
+      setTimeout(() => {
+        this.setState({ loading: false }, () => {
+          this.ensurePlaying();
+          this.onScroll();
+          this.heroIntro();
+        });
+      }, 340);
+    };
+    const vid = this.q('[data-loop-video]');
+    if (vid) {
+      if (vid.readyState >= 3) done();
+      else {
+        vid.addEventListener('canplaythrough', done, { once: true });
+        vid.addEventListener('loadeddata', () => setTimeout(done, 400), { once: true });
+        vid.addEventListener('error', done, { once: true });
+      }
+    }
+    setTimeout(done, 4500);
+  }
+}
+</script>
+</body>
+</html>
