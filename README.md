@@ -61,17 +61,7 @@ scroll scrubbing instead of the looping film, re-encode with dense keyframes
 (`-g 6 -keyint_min 6 -sc_threshold 0`) — sparse keyframes are what make seeking
 feel sticky.
 
-**Wire the two forms.** The private-bookings form and the newsletter signup
-currently confirm in the UI without sending anything. On Netlify the fastest fix
-is Netlify Forms — add `netlify` and a `form-name` to each `<form>` in
-`index.html`:
-
-```html
-<form name="bookings" method="POST" data-netlify="true">
-  <input type="hidden" name="form-name" value="bookings">
-```
-
-Submissions then show up under Site configuration → Forms.
+**Netlify Forms** collects bookings and newsletter requests via forms.html. Keep form detection enabled. Review submissions in Netlify Forms. Mailing campaigns and staff notifications require separate configuration.
 
 **Still needed from you**
 - Real photography for the eight gallery slots, the three merch shots, and the

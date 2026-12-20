@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -134,7 +134,7 @@
   <div id="top"></div>
 
     <section data-hero="marquee" data-screen-label="Hero B — Marquee" style="position: relative; display: block; height: 100vh; min-height: 640px; overflow: hidden; background: #0f1018;">
-    <video data-loop-video src="assets/hero.mp4" muted loop autoPlay playsInline preload="auto" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .82; filter: brightness(1.1) contrast(1.05); animation: mvl-drift 26s ease-in-out infinite;"></video>
+    <video data-loop-video src="assets/hero.mp4" muted loop playsInline preload="none" poster="assets/hero-cover.jpg" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .82; filter: brightness(1.1) contrast(1.05); "></video>
     <div style="position: absolute; inset: 0; background: radial-gradient(90% 70% at 50% 40%, rgba(38,42,96,0.12) 0%, rgba(22,24,38,0.32) 60%, rgba(22,24,38,0.35) 100%);"></div>
     <div style="position: absolute; inset: 0; opacity: .2; pointer-events: none; background-image: repeating-linear-gradient(0deg, rgba(233,233,237,0.06) 0px, rgba(233,233,237,0.06) 1px, transparent 1px, transparent 3px);"></div>
 
@@ -148,14 +148,15 @@
         <a href="#find" style="padding: 15px 30px; border-radius: 999px; border: 1px solid #3f424d; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #b2b6ca; text-decoration: none; transition: border-color .25s ease, transform .25s ease; text-shadow: 0 4px 20px rgba(0,0,0,0.85);" style-hover="border-color: #75798c; transform: translateY(-2px);">Hours &amp; directions</a>
       </div>
     </div>
+      <button type="button" onClick="{{ toggleFilm }}" style="position:absolute; bottom:56px; left:14px; z-index:6; padding:10px 18px; background:#111321aa; color:#f3dbad; border:1px solid #d4a85a77; border-radius:24px; cursor:pointer; font:600 12px Inter,sans-serif;">{{ filmLabel }}</button>
 
     <div style="position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid #292b31; background: rgba(22,24,38,0.72); backdrop-filter: blur(10px); overflow: hidden; padding: 14px 0;">
       <div style="display: flex; width: max-content; animation: mvl-marquee 26s linear infinite; gap: 0;">
         <div style="display: flex; align-items: center; gap: 38px; padding-right: 38px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #75798c; white-space: nowrap;">
-          <span>La Vampira</span><span style="color: #5d5294;">✦</span><span>Escandalo</span><span style="color: #5d5294;">✦</span><span>Santeria</span><span style="color: #5d5294;">✦</span><span>Como La Flor</span><span style="color: #5d5294;">✦</span><span>El Cucuy</span><span style="color: #5d5294;">✦</span><span>Happy Hour 8–10:30</span><span style="color: #5d5294;">✦</span>
+          <span>La Vampira</span><span style="color: #5d5294;">✦</span><span>Escandalo</span><span style="color: #5d5294;">✦</span><span>Santeria</span><span style="color: #5d5294;">✦</span><span>Como La Flor</span><span style="color: #5d5294;">✦</span><span>El Cucuy</span><span style="color: #5d5294;">✦</span><span>$3 Happy Hour</span><span style="color: #5d5294;">✦</span>
         </div>
         <div aria-hidden="true" style="display: flex; align-items: center; gap: 38px; padding-right: 38px; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #75798c; white-space: nowrap;">
-          <span>La Vampira</span><span style="color: #5d5294;">✦</span><span>Escandalo</span><span style="color: #5d5294;">✦</span><span>Santeria</span><span style="color: #5d5294;">✦</span><span>Como La Flor</span><span style="color: #5d5294;">✦</span><span>El Cucuy</span><span style="color: #5d5294;">✦</span><span>Happy Hour 8–10:30</span><span style="color: #5d5294;">✦</span>
+          <span>La Vampira</span><span style="color: #5d5294;">✦</span><span>Escandalo</span><span style="color: #5d5294;">✦</span><span>Santeria</span><span style="color: #5d5294;">✦</span><span>Como La Flor</span><span style="color: #5d5294;">✦</span><span>El Cucuy</span><span style="color: #5d5294;">✦</span><span>$3 Happy Hour</span><span style="color: #5d5294;">✦</span>
         </div>
       </div>
     </div>
@@ -173,7 +174,7 @@
         <p data-reveal style="margin: 0 0 20px; font-size: 16px; line-height: 1.7; color: #b2b6ca; text-wrap: pretty;">Mi Vida Loca opened for the people who want a real night out — the kind where the room is loud, the pours are honest and nobody's checking their phone. Thursday through Sunday, 8:30 to 2. Walk in.</p>
         <div data-reveal style="margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
           <div><div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 46px; font-weight: 700; line-height: 1; color: #f3f5fe;">$12</div><div style="margin-top: 6px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Specialty cocktails</div></div>
-          <div><div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 46px; font-weight: 700; line-height: 1; color: #f3f5fe;">$3</div><div style="margin-top: 6px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Happy hour, daily</div></div>
+          <div><div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 46px; font-weight: 700; line-height: 1; color: #f3f5fe;">$3</div><div style="margin-top: 6px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Happy hour</div></div>
           <div><div style="font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-size: 46px; font-weight: 700; line-height: 1; color: #f3f5fe;">4</div><div style="margin-top: 6px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #75798c;">Nights a week</div></div>
         </div>
       </div>
@@ -322,7 +323,7 @@
     <div style="position: absolute; inset: 0; background: radial-gradient(70% 120% at 20% 0%, #353b80 0%, rgba(53,59,128,0) 65%);"></div>
     <div data-cols style="position: relative; max-width: 1240px; margin: 0 auto; padding: 106px 28px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center;">
       <div>
-        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5afe8; margin-bottom: 20px;">Daily · 8:00 PM – 10:30 PM</div>
+        <div data-reveal style="font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: #b5afe8; margin-bottom: 20px;"><a href="https://instagram.com/mividalocabar" style="color:inherit">Check Instagram for times ↗</a></div>
         <h2 data-reveal style="margin: 0; font-family: 'Big Shoulders Display', 'Inter', sans-serif; font-weight: 800; font-size: clamp(52px, 8vw, 148px); line-height: .84; text-transform: uppercase; color: #f5f4ff;">Happy<br>Hour</h2>
       </div>
       <div data-reveal style="display: grid; gap: 2px; background: rgba(233,233,237,0.14); border-radius: 14px; overflow: hidden;">
@@ -451,6 +452,7 @@
               <label style="display: grid; gap: 8px;"><span style="font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #c9a878;">Estimated headcount</span><input value="{{ booking.headcount }}" onChange="{{ setHeadcount }}" type="number" min="1" placeholder="e.g. 40" style="width: 100%; padding: 14px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); backdrop-filter: blur(6px); color: #e9e9ed; font-family: inherit; font-size: 14px; transition: border-color .25s ease, box-shadow .25s ease;" style-focus="border-color: #d4a85a; box-shadow: 0 0 0 3px rgba(212,168,90,0.16);"></label>
             </div>
             <button onClick="{{ bookingNext }}" style="margin-top: 6px; width: 100%; appearance: none; cursor: pointer; padding: 16px 30px; border-radius: 999px; border: 1.5px solid #d4a85a; background: linear-gradient(180deg, rgba(212,168,90,0.14), rgba(212,168,90,0.04)); color: #f0dcb2; font-family: inherit; font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; transition: background .3s ease, box-shadow .3s ease, transform .3s ease;" style-hover="background: linear-gradient(180deg, rgba(212,168,90,0.26), rgba(212,168,90,0.1)); box-shadow: 0 0 24px rgba(212,168,90,0.25); transform: translateY(-1px);">Continue →</button>
+            <div role="status" style="color:#f5d399">{{ bookingStatus }}</div>
           </div>
         </sc-if>
 
@@ -582,7 +584,7 @@
       </div>
       <form onSubmit="{{ submitNewsletter }}" style="display: flex; gap: 10px; flex-wrap: wrap;">
         <div style="flex: 1; min-width: 200px; position: relative;">
-          <input name="email" type="email" required="required" placeholder="you@email.com" style="width: 100%; padding: 15px 4px; border: none; border-bottom: 1px solid #3f424d; background: transparent; color: #e9e9ed; font-family: inherit; font-size: 14px; box-sizing: border-box;">
+          <input name="email" type="email" required="required" aria-label="Newsletter email" placeholder="you@email.com" style="width: 100%; padding: 15px 4px; border: none; border-bottom: 1px solid #3f424d; background: transparent; color: #e9e9ed; font-family: inherit; font-size: 14px; box-sizing: border-box;">
           <span data-input-underline style="position: absolute; left: 0; bottom: 0; height: 2px; width: 0%; background: #d4a85a; transition: width .35s ease; box-shadow: 0 0 10px rgba(212,168,90,0.6);"></span>
         </div>
         <button data-magnetic-btn type="submit" style="appearance: none; cursor: pointer; padding: 15px 30px; border-radius: 999px; border: 1px solid #d4a85a; background: transparent; color: #f0dcb2; font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; transition: background .25s ease, color .25s ease;" style-hover="background: rgba(212,168,90,0.16); color: #fff3dd;">Sign up</button>
@@ -708,11 +710,11 @@ class Component extends DCLogic {
     chatMessages: [{ role: 'bot', text: 'Hey! I\u2019m here to help with hours, the menu, happy hour, private bookings, or finding us. What do you need?' }] };
 
   chatKnowledge = [
-    { keys: ['hour', 'open', 'close', 'when'], a: 'We\u2019re open Thursday through Sunday, 8:30 PM to 2:00 AM. Happy hour runs daily from 8:00 to 10:30 PM \u2014 $3 domestic beer, $3 imported beer, $3 well drinks.' },
-    { keys: ['happy hour', 'discount', 'deal'], a: 'Happy hour is daily, 8:00\u201310:30 PM: $3 domestic beer bottles, $3 imported beer bottles, $3 well drinks.' },
+    { keys: ['happy hour', 'discount', 'deal'], a: 'Happy hour features $3 domestic bottles, imported bottles and well drinks. Check @mividalocabar for times.' },
+    { keys: ['hour', 'open', 'close', 'when'], a: 'We\u2019re open Thursday through Sunday, 8:30 PM to 2:00 AM. Check Instagram for happy hour times.' },
     { keys: ['address', 'location', 'where', 'direction', 'park'], a: 'We\u2019re at 912 Williamson Ave, Fullerton, CA 92832. Tap "Get Directions" in the Find Us section and Maps will route you straight there.' },
     { keys: ['cocktail', 'drink', 'menu', 'signature'], a: 'Our five signature cocktails are $12 each: La Vampira (tequila, blood orange, tajín rim), Escandalo (mezcal, ancho chile, smoky), Santeria (gin, raspberry, botanical), Como La Flor (rum, orgeat, dark rum float), and El Cucuy (bourbon, elderflower, ginger beer). Full flavor notes are in the Cocktails section.' },
-    { keys: ['beer', 'bottle'], a: 'We pour domestic and imported beer bottles \u2014 $3 each during happy hour (8\u201310:30 PM daily). Check the Menu section for the full list.' },
+    { keys: ['beer', 'bottle'], a: 'We pour domestic and imported beer bottles \u2014 $3 each during happy hour. Check the Menu section for the full list.' },
     { keys: ['reserv', 'table', 'book a table'], a: 'We don\u2019t take table reservations for regular nights \u2014 it\u2019s walk-in. For parties, birthdays, or a full buyout, use "Book an event" and our team replies within 48 hours.' },
     { keys: ['event', 'private', 'buyout', 'party', 'birthday'], a: 'For private events we offer a VIP Section (from $600), Lounge Buyout (from $2,200), or Full Venue Takeover (from $5,000), plus beverage packages from $28\u2013$55/head. Scroll to "Take the Room" to start a request.' },
     { keys: ['music', 'dj', 'band', 'live', 'lineup'], a: 'Live music runs Thursday through Sunday \u2014 Latin house DJ sets, a live band + DJ on Fridays, featured live acts Saturdays, and a slower R&B Sunday Session. Follow @mividalocabar for the week\u2019s lineup.' },
@@ -768,13 +770,14 @@ class Component extends DCLogic {
 
   // Thu–Sun 8:30 PM–2 AM, America/Los_Angeles.
   isOpenNow() {
-    try {
-      const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', weekday: 'short', hour: 'numeric', hour12: false }).formatToParts(new Date());
-      const day = parts.find((p) => p.type === 'weekday').value;
-      const hour = parseInt(parts.find((p) => p.type === 'hour').value, 10);
-      const openDays = ['Thu', 'Fri', 'Sat', 'Sun'];
-      return openDays.includes(day) && (hour >= 20 || hour < 2);
-    } catch (e) { return false; }
+    const parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Los_Angeles', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    }).formatToParts(new Date());
+    const part = type => parts.find(p => p.type === type).value;
+    const minutes = Number(part('hour')) * 60 + Number(part('minute'));
+    const day = part('weekday');
+    return (minutes >= 1230 && ['Thu','Fri','Sat','Sun'].includes(day)) ||
+      (minutes < 120 && ['Fri','Sat','Sun','Mon'].includes(day));
   }
 
   packagesData = [
@@ -805,7 +808,12 @@ class Component extends DCLogic {
       packageLabel: chosenPkg ? chosenPkg.name : 'No package selected',
       tiers: this.tiersData.map((t) => ({ ...t, bg: t.key === this.state.booking.tier ? 'rgba(212,168,90,0.1)' : '#1a1c2b', border: t.key === this.state.booking.tier ? '#d4a85a' : 'rgba(212,168,90,0.25)' })),
       pickTier: (e) => this.setState({ booking: { ...this.state.booking, tier: e.currentTarget.getAttribute('data-key') } }),
-      liveStatus: this.isOpenNow() ? 'Open now' : 'Doors open 8:30 PM',
+      liveStatus: this.isOpenNow() ? 'Open until 2 AM' : 'Thu–Sun · 8:30 PM–2 AM',
+      filmLabel: this.state.playing ? 'Pause film' : 'Play film',
+      toggleFilm: () => {
+        this.filmPaused = !this.q('[data-loop-video]').paused;
+        this.ensurePlaying();
+      },
       copyLabel: this.state.copyLabel,
       copyAddress: () => {
         const text = '912 Williamson Ave, Fullerton, CA 92832';
@@ -826,8 +834,16 @@ class Component extends DCLogic {
       setHeadcount: (e) => this.setState({ booking: { ...this.state.booking, headcount: e.currentTarget.value } }),
       setDate: (e) => this.setState({ booking: { ...this.state.booking, date: e.currentTarget.value } }),
       pickPackage: (e) => this.setState({ booking: { ...this.state.booking, package: e.currentTarget.getAttribute('data-key') } }),
-      bookingNext: () => this.setState({ bookingStep: Math.min(3, this.state.bookingStep + 1) }),
-      bookingBack: () => this.setState({ bookingStep: Math.max(1, this.state.bookingStep - 1) }),
+      bookingNext: () => {
+        const { occasion, headcount, date } = this.state.booking;
+        const today = new Intl.DateTimeFormat('sv-SE', {timeZone:'America/Los_Angeles'}).format(new Date());
+        if (this.state.bookingStep === 1 && (!occasion.trim() || !date || date < today || !Number.isInteger(+headcount) || +headcount < 1)) {
+          this.setState({ bookingStatus: 'Enter an occasion, today or a future date, and a whole number of guests.' });
+          return;
+        }
+        this.setState({ bookingStep: Math.min(3, this.state.bookingStep + 1), bookingStatus: '' });
+      },
+      bookingBack: () => this.setState({ bookingStatus: '', bookingStep: Math.max(1, this.state.bookingStep - 1) }),
       openDrink: (e) => {
         const key = e.currentTarget.getAttribute('data-key');
         this.setState({ activeKey: key, upgradeStatus: '' });
@@ -842,14 +858,7 @@ class Component extends DCLogic {
       upgradeDrink: () => this.setState({ upgradeStatus: 'Added — your bartender will make the swap.' }),
       bookingStatus: this.state.bookingStatus,
       newsletterStatus: this.state.newsletterStatus,
-      submitBooking: (e) => {
-        e.preventDefault();
-        const f = e.currentTarget;
-        const raw = f.fullname && f.fullname.value ? f.fullname.value.trim() : '';
-        const first = raw ? raw.split(' ')[0] : 'friend';
-        this.setState({ bookingStatus: 'Got it, ' + first + '. We\u2019ll come back to you within 48 hours. (Demo form \u2014 wire to a real endpoint before launch.)', bookingStep: 3 });
-        f.reset();
-      },
+      submitBooking: e => this.sendForm(e, 'bookings'),
       chatOpen: this.state.chatOpen,
       chatClosed: !this.state.chatOpen,
       chatUnread: this.state.chatUnread,
@@ -876,11 +885,7 @@ class Component extends DCLogic {
       },
       onChatInputChange: (e) => this.setState({ chatInput: e.currentTarget.value }),
       submitChat: (e) => { e.preventDefault(); this.sendChat(this.state.chatInput); },
-      submitNewsletter: (e) => {
-        e.preventDefault();
-        e.currentTarget.reset();
-        this.setState({ newsletterStatus: 'You\u2019re on the list. (Demo form \u2014 connect your provider before launch.)' });
-      }
+      submitNewsletter: e => this.sendForm(e, 'newsletter')
     };
   }
 
@@ -931,8 +936,38 @@ class Component extends DCLogic {
     }, delay);
   }
 
+  async sendForm(e, name) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const booking = name === 'bookings';
+    const key = booking ? 'bookingStatus' : 'newsletterStatus';
+    if (this[key]) return;
+    const data = new URLSearchParams(new FormData(form));
+    data.set('form-name', name);
+    if (booking) Object.entries(this.state.booking).forEach(([k,v]) => data.set(k,v));
+    this[key] = true;
+    this.setState({ [key]: 'Sending…' });
+    try {
+      const response = await fetch('/forms.html', { method: 'POST', body: data });
+      if (!response.ok) throw new Error();
+      form.reset();
+      this.setState({ [key]: booking ? 'Inquiry received. Your date is pending confirmation.' : 'Thanks for signing up!' });
+    } catch {
+      this.setState({ [key]: 'Could not send. Please retry or DM @mividalocabar on Instagram.' });
+    } finally {
+      this[key] = false;
+    }
+  }
+
   componentDidMount() {
     this.mobile = window.matchMedia('(max-width: 900px)').matches;
+    this.clock = setInterval(() => this.setState({ tick: Date.now() }), 30000);
+    this.filmPaused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const film = this.q('[data-loop-video]');
+    film.onplaying = () => this.setState({ playing: true });
+    film.onpause = () => this.setState({ playing: false });
+    this.syncFilm = () => this.ensurePlaying();
+    document.addEventListener('visibilitychange', this.syncFilm);
     this.narrow = window.matchMedia('(max-width: 767px)').matches;
     this.applyResponsive();
     this.applyProps();
@@ -973,6 +1008,8 @@ class Component extends DCLogic {
   }
 
   componentWillUnmount() {
+    clearInterval(this.clock);
+    document.removeEventListener('visibilitychange', this.syncFilm);
     if (this._io) this._io.disconnect();
     if (this._onScrollBound) {
       window.removeEventListener('scroll', this._onScrollBound);
@@ -1031,6 +1068,7 @@ class Component extends DCLogic {
   ensurePlaying() {
     const v = this.q('[data-loop-video]');
     if (!v) return;
+    if (this.filmPaused || document.hidden) { v.pause(); return; }
     v.muted = true;
     v.defaultMuted = true;
     v.loop = true;
